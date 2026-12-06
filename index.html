@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8a6a1" />
+    <title>For Someone Special</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">♥</span>
+          <span>Moo</span>
+        </a>
+        <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music">
+          <span class="equalizer" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span class="music-label">a little song</span>
+        </button>
+      </nav>
+
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">a little something, just for you</p>
+          <h1>To the person who I once loved.</h1>
+          <p class="intro">
+            I know things may have not go as planned, but I want you to know that I 
+            still care about you and I will always be here for you. I hope this 
+            little note can bring a smile to your face and remind you of the good 
+            times we shared together back then. I hope you are doing well and that life
+            is treating you kindly. I will always cherish the memories we made and 
+            the love we shared. I hope you find happiness and fulfillment in all that you do, and that you are surrounded by people who love and support you. Please know that you will always have a special place in my heart, and I will always be here for you if you ever need me.
+          </p>
+          <button class="primary-button" id="openLetter" type="button">
+            Open my letter
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="polaroid-wrap" aria-label="A romantic keepsake card">
+          <div class="tape tape-top" aria-hidden="true"></div>
+          <div class="polaroid">
+            <div class="photo">
+              <!-- Replace "favorite-photo.svg" with your image file name, for example "my-photo.jpg". -->
+              <img
+                src="E.jpg"
+                alt="One of my favorite views"
+              />
+            </div>
+            <p>one of my favorite views</p>
+          </div>
+          <div class="floating-note" aria-hidden="true">
+            <span>always</span>
+            <strong>you</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="reasons" aria-labelledby="reasons-title">
+        <div class="section-heading">
+          <p class="eyebrow">Goodluck Future Teacher</p>
+          <h2 id="reasons-title">Notes for you</h2>
+        </div>
+
+        <div class="reason-grid">
+          <article class="reason-card">
+            <span class="reason-number">01</span>
+            <div class="reason-icon" aria-hidden="true">☀</div>
+            <h3>Study Hard Future Teacher</h3>
+            <p>Study hard specially that you're already in college where every
+            thing is more challenging and requires more effort. I know you can
+            do it and I will always be here to support you in every step of the way.
+            </p>
+          </article>
+          <article class="reason-card featured">
+            <span class="reason-number">02</span>
+            <div class="reason-icon" aria-hidden="true">♡</div>
+            <h3>I wish times would have been different</h3>
+            <p>I should have fought for us back then. I was a coward but I'm not anymore.
+              If you somehow give me another chance and forget the past, I will do everything
+              in my power to make you happy and I will never let you go.
+            </p>
+          </article>
+          <article class="reason-card">
+            <span class="reason-number">03</span>
+            <div class="reason-icon" aria-hidden="true">✦</div>
+            <h3>The future is unpredictable</h3>
+            <p>We don't know what may unfold in the future but I hope that you will succeed in 
+              in your dreams. Who know's you might be something much more than what you have planned
+              today. I just hope that you will thrive in every problem that you might face during your
+              time here in college. Laban lang palagi Moo, kaya mo yan.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="promise">
+        <div class="promise-heart" aria-hidden="true">
+          <span>♥</span>
+        </div>
+        <div class="promise-copy">
+          <p class="eyebrow">one small promise</p>
+          <h2>I’ll always choose you</h2>
+          <p>I always do, even after the 3 years of me waiting for you I'm still choosing
+            the person that I love back in grade 10. No matter what happens today don't let
+            it get into you.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="letter-modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle" aria-hidden="true">
+      <button class="modal-backdrop" id="closeBackdrop" type="button" aria-label="Close letter"></button>
+      <article class="letter">
+        <button class="letter-close" id="closeLetter" type="button" aria-label="Close letter">×</button>
+        <p class="eyebrow">for you, always</p>
+        <h2 id="letterTitle">Moo,</h2>
+        <p>
+          If I could hold on to one feeling forever, it would be the happiness I feel whenever we're together—a feeling that makes everything seem brighter, lighter, and more beautiful.
+        </p>
+        <p>
+          Thank you for all the laughter, meaningful conversations, and countless little moments we've shared. I truly appreciate you and all the ways you've made my life more special, even through things words could never fully express.
+        </p>
+        <p class="signature">With all my heart, <span>L.L.L. ♥</span></p>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
